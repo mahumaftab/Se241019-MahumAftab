@@ -2,3 +2,4 @@
 print("Roll Number: SE241019")
 print("CI Pipeline Project")
 print("My GitHub Actions pipeline is working!")
+print("CI Pipeline automatic test successful!")
